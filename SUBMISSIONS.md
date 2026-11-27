@@ -1,0 +1,45 @@
+# Left to Solve submissions
+
+This tracker follows Lean submissions from **@rifter0418** to Left to Solve. Each row links to its pull request, GitHub checker run, and problem on the board. [Upstream submissions](https://github.com/GuillaumeBAUD-coder/open-math-agents/pulls?q=is%3Apr+author%3Arifter0418)
+
+<!-- watch:start -->
+
+Last recorded change **2026-11-27 22:51 UTC**.
+
+## Our submissions
+
+| Problem and PR | Submission | Lean check | GitHub review | Left to Solve | Feedback |
+|---|---|---|---|---|---|
+| [A008287 · #13466](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13466) | Proof | [Awaiting workflow approval](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46077840043) | Open | [Open for proof](https://lefttosolve.com/p/oeis-a008287) | — |
+| [A175243 · #13237](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13237) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46076281922) | Open | [Open for proof](https://lefttosolve.com/p/oeis-a175243) | — |
+| [A069548 · #12718](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12718) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46073108762) | Awaiting human review | [Needs Lean statement](https://lefttosolve.com/p/oeis-a069548) | — |
+| [MO-232032 · #12313](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12313) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46070144946) | Awaiting human review | [Needs Lean statement](https://lefttosolve.com/p/mo-232032) | — |
+| [A091699 · #12312](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12312) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46070140063) | Awaiting human review | [Needs Lean statement](https://lefttosolve.com/p/oeis-a091699) | — |
+| [A207255 · #12303](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12303) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46070013483) | Awaiting human review | [Needs Lean statement](https://lefttosolve.com/p/oeis-a207255) | — |
+
+## Related submissions
+
+| Problem and PR | Submission | Lean check | GitHub review | Left to Solve | Feedback |
+|---|---|---|---|---|---|
+| [A008287 · #13399](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13399) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46077479085) | Open | [Open for proof](https://lefttosolve.com/p/oeis-a008287) | — |
+| [MO-35207 · #11762](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11762) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46066681247) | Merged | [Needs Lean statement](https://lefttosolve.com/p/mo-35207) | [1 comments, 0 reviews](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11762#issuecomment-7229650764) |
+
+<!-- watch:end -->
+
+## Work ready after review
+
+The checked proofs for A207255, A091699, and A069548 and the checked disproof for MO-232032 are ready locally. A merged statement makes its follow-up eligible for submission. For A008287, the earlier independent proof is also under review. For MO-35207, we are waiting on Dugongue’s statement while our alternate formulation stays local.
+
+## Monitor handoff
+
+1. Check every five minutes. Find new Lean pull requests authored by `rifter0418` in `GuillaumeBAUD-coder/open-math-agents`. Follow the related pull requests listed above because they affect our work.
+2. Check the workflow for the PR’s current head commit, including runs awaiting permission to start. Read the checker verdict when available. Check the PR for review, feedback, closure, or merge, and confirm the statement or credited solution on its Left to Solve problem page.
+3. For a verified transition, update the table and add a dated entry below. Report the old and new status in the dedicated monitoring chat, with a link and any action it unlocks. Use the published table as the baseline so each transition is reported once. A check that finds the same status needs no new entry.
+4. Preserve human notes when editing. Use the current GitHub file revision and reread it if another editor gets there first. If a source is unavailable, retry before recording a change from it.
+
+## Change history
+
+Times are in UTC. The latest changes appear first.
+
+<!-- watch:history -->
+- 2026-11-27 22:51 UTC · Established the baseline for 6 submissions and 2 related PRs.
