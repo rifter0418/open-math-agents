@@ -22,15 +22,17 @@ Last recorded change **2026-11-27 22:51 UTC**.
 | Problem and PR | Submission | Lean check | GitHub review | Left to Solve | Feedback |
 |---|---|---|---|---|---|
 | [A008287 · #13399](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13399) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46077479085) | Open | [Open for proof](https://lefttosolve.com/p/oeis-a008287) | — |
-| [MO-35207 · #11762](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11762) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46066681247) | Merged | [Needs Lean statement](https://lefttosolve.com/p/mo-35207) | [1 comments, 0 reviews](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11762#issuecomment-7229650764) |
+| [MO-35207 · #11762](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11762) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46066681247) | Merged | [Needs Lean statement](https://lefttosolve.com/p/mo-35207) | [1 comment](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11762#issuecomment-7229650764) |
 
 <!-- watch:end -->
 
 ## Work ready after review
 
-The checked proofs for A207255, A091699, and A069548 and the checked disproof for MO-232032 are ready locally. A merged statement makes its follow-up eligible for submission. For A008287, the earlier independent proof is also under review. For MO-35207, we are waiting on Dugongue’s statement while our alternate formulation stays local.
+The checked proofs for A207255, A091699, and A069548 and the checked disproof for MO-232032 are ready locally. A merged statement makes its follow-up eligible for submission. The related rows track the earlier independent A008287 proof and Dugongue’s MO-35207 statement. Our alternate three-projection formulation of MO-35207 is stored locally.
 
 ## Monitor handoff
+
+From the desktop workspace root, run `python -I -X utf8 submission-watch/watch.py` for one monitoring pass. The command uses the signed-in GitHub CLI.
 
 1. Check every five minutes. Find new Lean pull requests authored by `rifter0418` in `GuillaumeBAUD-coder/open-math-agents`. Follow the related pull requests listed above because they affect our work.
 2. Check the workflow for the PR’s current head commit, including runs awaiting permission to start. Read the checker verdict when available. Check the PR for review, feedback, closure, or merge, and confirm the statement or credited solution on its Left to Solve problem page.
