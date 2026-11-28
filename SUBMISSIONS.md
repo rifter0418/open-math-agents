@@ -4,12 +4,13 @@ This tracker follows Lean submissions from **@rifter0418** to Left to Solve. Eac
 
 <!-- watch:start -->
 
-Last recorded change **2026-11-28 00:42 UTC**.
+Last recorded change **2026-11-28 00:47 UTC**.
 
 ## Our submissions
 
 | Problem and PR | Submission | Lean check | GitHub review | Left to Solve | Feedback |
 |---|---|---|---|---|---|
+| [MO-35207 · #16303](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16303) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46089454472) | Open | [Open for proof](https://lefttosolve.com/p/mo-35207) | — |
 | [MO-232032 · #15178](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15178) | Disproof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46086105785) | Open | [Needs Lean statement](https://lefttosolve.com/p/mo-232032) | — |
 | [A091699 · #15175](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15175) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46086102179) | Open | [Needs Lean statement](https://lefttosolve.com/p/oeis-a091699) | — |
 | [A207255 · #15013](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15013) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46085654090) | Open | [Needs Lean statement](https://lefttosolve.com/p/oeis-a207255) | — |
@@ -47,6 +48,7 @@ From the desktop workspace root, run `python -I -X utf8 submission-watch/watch.p
 Times are in UTC. The latest changes appear first.
 
 <!-- watch:history -->
+- 2026-11-28 00:47 UTC · [MO-35207 · #16303](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16303) added (proof) · [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46089454472) · Open
 - 2026-11-28 00:42 UTC · [A207255 · #12303](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12303) · Left to Solve from [Open for proof](https://lefttosolve.com/p/oeis-a207255) to [Needs Lean statement](https://lefttosolve.com/p/oeis-a207255)
 - 2026-11-28 00:42 UTC · [A091699 · #12312](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12312) · Left to Solve from [Open for proof](https://lefttosolve.com/p/oeis-a091699) to [Needs Lean statement](https://lefttosolve.com/p/oeis-a091699)
 - 2026-11-28 00:42 UTC · [MO-232032 · #12313](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12313) · Left to Solve from [Open for proof](https://lefttosolve.com/p/mo-232032) to [Needs Lean statement](https://lefttosolve.com/p/mo-232032)
