@@ -4,7 +4,7 @@ This tracker follows Lean submissions from **@rifter0418** to Left to Solve. Eac
 
 <!-- watch:start -->
 
-Last recorded change **2026-11-28 00:57 UTC**.
+Last recorded change **2026-11-28 01:02 UTC**.
 
 ## Our submissions
 
@@ -13,7 +13,7 @@ Last recorded change **2026-11-28 00:57 UTC**.
 | [MO-35207 · #16303](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16303) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46089454472) | Open | [Open for proof](https://lefttosolve.com/p/mo-35207) | — |
 | [MO-232032 · #15178](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15178) | Disproof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46086105785) | Open | [Needs Lean statement](https://lefttosolve.com/p/mo-232032) | — |
 | [A091699 · #15175](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15175) | Proof | [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46086102179) | Open | [Needs Lean statement](https://lefttosolve.com/p/oeis-a091699) | — |
-| [A207255 · #15013](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15013) | Proof | [Running](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46085654090) | Open | [Needs Lean statement](https://lefttosolve.com/p/oeis-a207255) | — |
+| [A207255 · #15013](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15013) | Proof | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46085654090) | Awaiting human review | [Needs Lean statement](https://lefttosolve.com/p/oeis-a207255) | — |
 | [A008287 · #13466](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13466) | Proof | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46077840043) | Awaiting human review | [Open for proof](https://lefttosolve.com/p/oeis-a008287) | — |
 | [A175243 · #13237](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13237) | Proof | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46076281922) | Awaiting human review | [Open for proof](https://lefttosolve.com/p/oeis-a175243) | — |
 | [A069548 · #12718](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12718) | Statement | [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46073108762) | Merged | [Needs Lean statement](https://lefttosolve.com/p/oeis-a069548) | [1 comment](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12718#issuecomment-7231240256) |
@@ -48,6 +48,7 @@ From the desktop workspace root, run `python -I -X utf8 submission-watch/watch.p
 Times are in UTC. The latest changes appear first.
 
 <!-- watch:history -->
+- 2026-11-28 01:02 UTC · [A207255 · #15013](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15013) · Lean check from [Running](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46085654090) to [Accepted by Lean](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46085654090). GitHub review from Open to Awaiting human review
 - 2026-11-28 00:57 UTC · [A207255 · #15013](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15013) · Lean check from [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46085654090) to [Running](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46085654090)
 - 2026-11-28 00:52 UTC · [A069548 · #12718](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12718) · GitHub review from Awaiting human review to Merged. Feedback from — to [1 comment](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12718#issuecomment-7231240256)
 - 2026-11-28 00:47 UTC · [MO-35207 · #16303](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16303) added (proof) · [Queued](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46089454472) · Open
